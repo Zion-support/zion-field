@@ -19,7 +19,7 @@
     {
       "id": "discovery",
       "repo": "Zion-support/zion-discovery",
-      "pages": "https://ziontechgroup.com/zion-discovery/",
+      "pages": "https://ziontechgroup.com/en/discovery/",
       "subdomain": "https://discovery.ziontechgroup.com",
       "title": "Zion Discovery"
     },
@@ -61,32 +61,32 @@
   ],
   "plans": {
     "discovery": {
-      "usd": "https://buy.stripe.com/8x214o8NW35l5Xp3hm4ZG0b",
-      "brl": "https://buy.stripe.com/9B69AU8NW5dt71t8BG4ZG09",
-      "price": "$99 / R$99",
-      "name": "Discovery",
-      "items": "One process \u00b7 report \u00b7 30-min session"
+      "usd": "https://ziontechgroup.com/en/discovery/",
+      "brl": "https://ziontechgroup.com/discovery/",
+      "price": "Free / Gratuito",
+      "name": "Free online Discovery",
+      "items": "Seven business questions · on-screen recommendations · optional email summary"
     },
     "consulting": {
       "usd": "https://buy.stripe.com/4gM14ofck0Xd1H94lq4ZG08",
       "brl": "https://buy.stripe.com/00w6oIaW46hx2Ld7xC4ZG0e",
       "price": "$499 / R$499",
       "name": "Consulting",
-      "items": "Strategy \u00b7 roadmap \u00b7 3 sessions"
+      "items": "Strategy · roadmap · 3 sessions"
     },
     "starter": {
       "usd": "https://buy.stripe.com/7sY00k7JScFV99Bf044ZG06",
       "brl": "https://buy.stripe.com/6oUcN6d4c8pFgC305a4ZG0d",
       "price": "$2,500 / R$2.500",
       "name": "Starter",
-      "items": "One automation in production \u00b7 30-day support"
+      "items": "One automation in production · 30-day support"
     },
     "growth": {
       "usd": "https://buy.stripe.com/aFa5kEd4c21h3PhdW04ZG07",
       "brl": "https://buy.stripe.com/bJecN6e8gfS7gC3dW04ZG0c",
       "price": "$8,000/mo",
       "name": "Growth",
-      "items": "Continuous ops \u00b7 contracted SLA"
+      "items": "Continuous ops · contracted SLA"
     }
   },
   "dns": [
